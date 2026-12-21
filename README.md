@@ -311,7 +311,6 @@ By working on this project, I gained hands-on experience in **C++ programming**,
 
 
 
-
 <h2 align="center">⭐ Explore repos & star favorites</h2>
 <div align="center">
 <p style="font-size:7px; line-height:1.2; letter-spacing:0.1px;">
@@ -325,9 +324,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 <a href="https://github.com/Dreamerol" aria-label="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol">Dreamerol • Mihaela Koseva (Михаела Косева) • AI Engineer • Data & Computer Vision</a>
 </p>
 </div>
-
-
-
 
 
 
